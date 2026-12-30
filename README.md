@@ -1,6 +1,9 @@
 # Shopify AI Assistant
 
+[English](README_EN.md) | **简体中文**
+
 [![CI](https://github.com/Kingfangpeng/shopify-ai-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Kingfangpeng/shopify-ai-assistant/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.11--3.13-3776AB?logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify_Admin_GraphQL-2026--07-7AB55C?logo=shopify&logoColor=white)
@@ -111,7 +114,7 @@ npm ci
 Set-Location ..
 docker compose -f vector-database.yml up -d
 .\.venv\Scripts\alembic.exe upgrade head
-.\.venv\Scripts\python.exe -m app.cli create-admin --username king
+.\.venv\Scripts\python.exe -m app.cli create-admin --username admin
 .\start-windows.bat
 ```
 
@@ -197,4 +200,7 @@ tests/                      后端、前端与 E2E 测试
 - Facebook/Google Ads 未接入并默认禁用。
 - Milvus 未启用自身账号鉴权，但端口仅绑定 `127.0.0.1`；本机其他进程仍可能访问。
 - SQLite、源文件和向量未做应用层静态加密，依赖 Windows 用户权限及 BitLocker/全盘加密。
-- 当前仓库用于作品展示，尚未附加开源许可证。
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
